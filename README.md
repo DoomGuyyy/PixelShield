@@ -19,7 +19,7 @@ https://github.com/MadryLab/photoguard
 ![Conceptual illustration](how-it-works.png)
 
 ## Results
-![Comparison](results.png)
+![Comparison](result.png)
 
 Test on an AI-generated person with Stable Diffusion 1.5 img2img. The edit of the protected image was heavily degraded. Results vary between photos, and other editors have not been tested.
 
