@@ -16,7 +16,7 @@ Based on the encoder attack idea from PhotoGuard (Salman et al., 2023, MIT Licen
 https://github.com/MadryLab/photoguard
 
 ## How it works
-![Conceptual illustration](images/how-it-works.png)
+![Conceptual illustration](how-it-works.png)
 
 ## Results
 
