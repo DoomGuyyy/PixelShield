@@ -24,4 +24,4 @@ Build the banner from your own results:
 
     python compare.py original.png edit.png protected_edit.png
 
-![Comparison](images/comparison.png)
+![Comparison](result.png)
